@@ -1,0 +1,1 @@
+# Spatial-Graph-Indexing-for-Accelerated-Range-Queries-on-Satellite-Segmentation-Maps-
